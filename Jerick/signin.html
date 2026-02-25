@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+</head>
+
+<body>
+
+    <h1>Registration Form</h1>
+    <hr>
+    
+    <form action="success.html">
+        
+        <fieldset>
+            <legend><strong>Personal Information</strong></legend>
+            <table cellpadding="10">
+                <tr>
+                    <td><label for="fname"><strong>First Name:</strong></label></td>
+                    <td><input type="text" id="fname" name="fname" placeholder="Enter First Name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="lname"><strong>Last Name:</strong></label></td>
+                    <td><input type="text" id="lname" name="lname" placeholder="Enter Last Name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="email"><strong>Email Address:</strong></label></td>
+                    <td><input type="email" id="email" name="email" placeholder="Enter Email" required></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><strong>Security Information</strong></legend>
+            <table cellpadding="10">
+                <tr>
+                    <td><label for="password"><strong>Password:</strong></label></td>
+                    <td><input type="password" id="password" name="password" placeholder="Enter Password" required></td>
+                </tr>
+                <tr>
+                    <td><label for="confirm"><strong>Confirm Password:</strong></label></td>
+                    <td><input type="password" id="confirm" name="confirm" placeholder="Confirm your Password" required></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+        <br>
+
+        <input type="submit" value="Register">
+        
+    </form>
+
+    <hr>
+    <p>Have an account? <a href="loginn.html">Login here</a></p>
+
+</body>
+</html>

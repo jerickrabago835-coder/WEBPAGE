@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="contact-style.css">
+</head>
+    <style>
+        html, body, header  {
+                    margin: 0;
+                    padding: 0;
+                    
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                }
+
+                .container{
+                    margin: 0;
+                    padding: 0;
+                    width: 100vw;
+                    height: 7vh;
+                    background-color: #1f2d3d;
+                    position: absolute;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-around;
+                    box-shadow: 1px 1px 1px rgb(0, 0, 0, 0.4);
+                }
+
+                h3{
+                    padding: 1em;
+                    color: #5747b3;
+                    letter-spacing: 3px;
+                }
+
+                ul, li{
+                    list-style: none;
+                    display: flex;
+                    padding: 1em;
+                    margin: 1;
+                }
+
+                li{
+                    cursor: pointer;
+                    transition: all .5s ease-in-out;
+                    margin: 1.5em;
+                    padding: 10px 15px;
+                    color: whitesmoke;
+                    border-radius: 20px;
+                }
+
+                li:hover{
+                    background-color: #5c5a5a;
+                    box-shadow: 3px 5px 5px;
+                }
+                * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+}
+
+header {
+    background-color: #1f2d3d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.contact-container {
+    width: 500px;
+    margin: 60px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+textarea {
+    height: 80px;
+    resize: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #1f2d3d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2e4057;
+}
+
+#message {
+    margin-top: 15px;
+    color: green;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1f2d3d;
+    color: white;
+    margin-top: 40px;
+}
+    </style>
+<body>
+       <header>
+        <div class="container">
+            <h3>G-SHOCK</h3>
+            <ul>
+                <li><a href="index.html"><p style="color: white;">Home</p></a></li>
+                <li><a href="Watches.html"><p style="color: white;">Product</p></a></li>
+                <li><a href="aboutus.html"><p style="color: white;">About Us</p></a></li>
+                <li><a href="signin.html"><p style="color: white;">Sign Up</p></a></li>
+                <li><a href="loginn.html"><p style="color: white;">Log In</p></a></li>
+                <li><a href="contactus.html"><p style="color: white;">Contact Us</p></a></li>
+            </ul>
+        </div>
+    </header>
+<header>
+    <h1>Contact Us</h1>
+</header>
+
+<div class="contact-container">
+    <form id="contactForm">
+
+        <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" required>
+        </div>
+
+        <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" required>
+        </div>
+
+        <div class="form-group">
+            <label>Address</label>
+            <textarea required></textarea>
+        </div>
+
+        <button type="submit">Submit</button>
+        <p id="message"></p>
+
+    </form>
+</div>
+
+<footer>
+    <p>© 2026 G-SHOCK, CASHIO. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
